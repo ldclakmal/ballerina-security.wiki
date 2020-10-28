@@ -114,9 +114,9 @@ service hellp on ep {
 
     @http:ResourceConfig {
         auth: {
-                enabled = true,
-                authHandlers: [ [h9, h10], [h11, h12] ],
-                scopes: [ ["s9", "s10"], ["s11", "s12"] ]
+            enabled = true,
+            authHandlers: [ [h9, h10], [h11, h12] ],
+            scopes: [ ["s9", "s10"], ["s11", "s12"] ]
         }
     }
     resource function sayHello(http:Caller caller, http:Request req) {
