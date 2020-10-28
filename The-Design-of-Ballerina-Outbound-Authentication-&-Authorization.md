@@ -12,3 +12,25 @@ In a particular authentication scheme, the implemented instance of the `auth:Out
 
 Next, the implemented instance of the `http:OutboundAuthHandler` is passed to the `http:Client` configuration as follows and the client is initialized with authentication.
 
+## APIs
+
+#### OutboundAuthProvider
+
+```ballerina
+public function generateToken() returns string|Error;
+public function  inspect(map<anydata> data) returns string|Error?;
+```
+
+  - BasicAuthInboundAuthProvider
+  - JwtAuthInboundAuthProvider
+  - OAuth2InboundAuthProvider
+
+#### OutboundAuthHandler
+
+```ballerina
+public function prepare(Request req) returns Request|AuthenticationError;
+public function inspect(Request req, Response resp) returns Request|AuthenticationError?;
+```
+
+  - BasicAuthOutboundAuthHandler
+  - BearerAuthOutboundAuthHandler
