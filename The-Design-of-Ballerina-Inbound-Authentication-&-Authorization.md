@@ -1,5 +1,3 @@
-# Ballerina Inbound Authentication/Authorization
-
 Ballerina inbound authentication is abstracted out into 2 layers called `http:InboundAuthHandler` and `auth:InboundAuthProvider`.
 
 The `auth:InboundAuthProvider` is a protocol-independent entity that only knows how to authenticate a user when the necessary information is provided. The `http:InboundAuthHandler` is a protocol-dependent entity that only knows how to access authentication related information.
